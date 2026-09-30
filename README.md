@@ -1,8 +1,11 @@
-## Démarrage et initialisation de l’application Spring Boot (BanqueService)
-![img.png](screens/img.png)
+# Spring GraphQL React Banking
 
-## Consultation des données de la base H2 via la console SQL
-![img_1.png](screens/img_1.png)
+Banking coursework project with a React frontend and repository assets documenting a Spring Boot GraphQL backend.
 
-## Interface React de gestion des comptes bancaires (Banque GraphQL)
-![img_2.png](screens/img_2.png)
+## Contents
+
+- React application source in `src/`
+- Package scripts and dependency configuration in `package.json`
+- Screenshots of application startup, H2 data inspection, and the banking interface
+
+The screenshots are retained as project evidence. Review the backend configuration and API implementation before treating this repository as a production-ready banking system.
